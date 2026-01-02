@@ -1,2 +1,0 @@
-# quick_sort_visualization_by_EasyX
-使用简单图形库完成快速排序的可视化
