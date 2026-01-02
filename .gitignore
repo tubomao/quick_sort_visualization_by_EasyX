@@ -1,0 +1,16 @@
+# Build outputs
+*.exe
+*.o
+*.out
+build/
+dist/
+*.dSYM/
+
+# Dependencies
+node_modules/
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
